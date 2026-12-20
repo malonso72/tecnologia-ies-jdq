@@ -27,15 +27,19 @@
 /*.ico
   Cache-Control: public, max-age=31536000, immutable
 
-# ─── CSS y JS · cache 1 año ─────────────────────────────────────
+# ─── CSS y JS · revalidar siempre ───────────────────────────────
+# Sin «immutable»: el navegador pregunta en cada visita y, si el archivo
+# no ha cambiado, el servidor responde 304 (ETag) sin descargar nada.
+# Así un cambio en una hoja de estilos o en un script llega en la
+# siguiente carga sin añadir ?v= a los enlaces. Misma política que cyr1.
 /assets/css/*
-  Cache-Control: public, max-age=31536000, immutable
+  Cache-Control: public, max-age=0, must-revalidate
 /assets/js/*
-  Cache-Control: public, max-age=31536000, immutable
+  Cache-Control: public, max-age=0, must-revalidate
 /*.css
-  Cache-Control: public, max-age=31536000, immutable
+  Cache-Control: public, max-age=0, must-revalidate
 /*.js
-  Cache-Control: public, max-age=31536000, immutable
+  Cache-Control: public, max-age=0, must-revalidate
 
 # ─── Fuentes · cache 1 año ──────────────────────────────────────
 /*.woff2
