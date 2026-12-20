@@ -34,3 +34,10 @@ Thumbs.db
 
 # Logs
 *.log
+
+# Archivos internos del repositorio: documentación de trabajo,
+# scripts de mantenimiento y plantillas (no son material del alumnado)
+CLAUDE.md
+README.md
+scripts/
+.gitattributes
