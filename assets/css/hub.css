@@ -72,3 +72,17 @@ html,body{background:radial-gradient(circle at top,#F8FBFF 0,#EAF2FA 40%,#D8E5F4
   .hd-hero,.aviso{box-shadow:none!important}
   .bc{break-inside:avoid;border:1px solid #999!important}
 }
+/* ── Portal: asignaturas en filas, con el estilo de tarjeta de TECI II (dic-2026) ── */
+.unidades-filas{display:grid;grid-template-columns:1fr;gap:12px}
+.uf{display:flex;align-items:center;gap:18px;padding:20px 22px;min-height:92px;box-sizing:border-box;background:#fff;border:1px solid #DCE2EA;border-radius:12px;box-shadow:0 2px 8px rgba(16,41,74,.05);text-decoration:none;color:#16243A;transition:box-shadow .15s,transform .15s,border-color .15s}
+.uf:hover{transform:translateY(-2px);box-shadow:0 8px 18px rgba(16,41,74,.10);border-color:#CBD3DE}
+.uf:focus-visible{outline:3px solid var(--principal2);outline-offset:2px}
+.uf::after{content:'\203A';margin-left:auto;padding-left:6px;font-size:1.8rem;color:#7C8796;line-height:1}
+.uf-ico{flex:none;width:48px;height:48px;padding:11px;border-radius:12px;background:var(--ico);fill:none;stroke:#fff;box-sizing:border-box}
+.uf-txt{display:flex;flex-direction:column;min-width:0}
+.uf-num{font-family:var(--cond);font-size:.74rem;font-weight:700;letter-spacing:.06em;color:#5E6B7C;line-height:1.1}
+.uf-tit{font-weight:700;font-size:1.12rem;line-height:1.2;color:#16243A}
+.uf-desc{font-size:.88rem;color:#5E6B7C;margin-top:3px;line-height:1.35}
+@media(min-width:700px){.unidades-filas{grid-template-columns:1fr 1fr;gap:16px}.uf{padding:16px 18px;gap:15px;min-height:84px}.uf-ico{width:42px;height:42px;padding:10px;border-radius:10px}.uf-tit{font-size:1rem}.uf-desc{font-size:.8rem;margin-top:2px}}
+@media(min-width:1000px){.unidades-filas{max-width:1100px;margin:0 auto}}
+.uf.curso-cyr1{--ico:#2EB088}.uf.curso-tyd2{--ico:#F08D3A}.uf.curso-tyd3{--ico:#B14152}.uf.curso-tec4{--ico:#8059B5}.uf.curso-teci{--ico:#1F5F94}.uf.curso-tutoria{--ico:#2E93A8}.uf.curso-atedu{--ico:#D4A72C}
